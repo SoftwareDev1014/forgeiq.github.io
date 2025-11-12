@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ForgeIQ — Smart Utility Apps</title>
+    <style>
+      :root {
+        --primary: #000000;
+        --secondary: #686868;
+        --bg: #5ecae6;
+        --text: #111827;
+        --muted: #6b7280;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      header {
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        color: #fff;
+        padding: 80px 20px;
+        text-align: center;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 2.5rem;
+      }
+      header p {
+        font-size: 1.2rem;
+        margin-top: 12px;
+        max-width: 640px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      main {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+      section {
+        margin-bottom: 60px;
+      }
+      h2 {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+        color: var(--primary);
+      }
+      .card {
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+        padding: 24px;
+        margin-bottom: 20px;
+      }
+      .grid {
+        display: grid;
+        gap: 20px;
+      }
+      .grid-3 {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      }
+      .grid-2 {
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      }
+      .feature {
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        padding: 20px;
+        text-align: center;
+      }
+      .feature h3 {
+        margin: 10px 0;
+        color: var(--secondary);
+      }
+      .contact p {
+        margin: 6px 0;
+      }
+      a {
+        color: var(--secondary);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      footer {
+        background: #111;
+        color: #ccc;
+        text-align: center;
+        padding: 30px 20px;
+      }
+      footer a {
+        color: #ccc;
+        margin: 0 8px;
+        font-size: 0.9rem;
+      }
+      @media (max-width: 600px) {
+        header h1 {
+          font-size: 2rem;
+        }
+        header p {
+          font-size: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Hero -->
+    <header>
+      <h1>ForgeIQ</h1>
+      <p>
+        ForgeIQ builds intelligent, reliable utility applications that simplify
+        everyday digital tasks and boost productivity for individuals and
+        businesses.
+      </p>
+    </header>
+
+    <main>
+      <!-- About -->
+      <section>
+        <h2>About Us</h2>
+        <div class="card">
+          <p>
+            ForgeIQ is a forward-thinking technology company dedicated to
+            crafting high-performance, user-focused utility apps. We combine
+            elegant design, secure engineering, and data-driven product
+            iteration to deliver tools that help users do more with less
+            friction.
+          </p>
+
+          <p>
+            <strong>Our focus:</strong> scalable, secure, and intuitive apps
+            that improve convenience, efficiency, and connectivity across
+            devices.
+          </p>
+        </div>
+      </section>
+
+      <!-- Products -->
+      <section>
+        <h2>Our Products</h2>
+        <div class="grid grid-3">
+          <div class="feature">
+            <h3>System Optimizers</h3>
+            <p>
+              A fast and secure way to organize, search, and protect your files
+              with ease. Cleanups, cache management, and lightweight performance
+              boosters for smoother device operation.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Productivity Tools</h3>
+            <p>
+              Task helpers, schedulers, and small automation utilities that save
+              time and reduce friction.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Connectivity Helpers</h3>
+            <p>
+              Utilities for network diagnostics, file transfer, and secure
+              sharing.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Media Player</h3>
+            <p>
+              A lightweight, flexible media player tool that allows users to
+              play their own audio and video files.
+              <strong>Note:</strong> ForgeIQ does not provide or distribute any
+              media content. The player is designed only for playback of
+              user-provided files.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us -->
+      <section>
+        <h2>Why Choose ForgeIQ?</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>🔒 Reliable & Secure</h3>
+            <p>
+              We use modern development practices to ensure our apps are safe,
+              private, and trustworthy.
+            </p>
+          </div>
+          <div class="card">
+            <h3>⚡ Fast & Lightweight</h3>
+            <p>
+              Our apps are designed to be efficient, lightweight, and optimized
+              for smooth performance.
+            </p>
+          </div>
+          <div class="card">
+            <h3>🌍 Global Reach</h3>
+            <p>
+              Serving customers worldwide with easy downloads and ongoing
+              updates to improve experience.
+            </p>
+          </div>
+          <div class="card">
+            <h3>📞 Dedicated Support</h3>
+            <p>
+              We’re here to help. Reach us anytime for assistance or business
+              inquiries.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section>
+        <h2>Contact Us</h2>
+        <div class="card contact">
+          <p>📞 Phone: <a href="tel:+239-744-5288">+1 206-385-9149</a></p>
+          <p>
+            ✉️ Email:
+            <a href="mailto:support@forgeiq.org"
+              >support@forgeiq.org</a
+            >
+          </p>
+          <p>📍 Headquarters: United States</p>
+          <p>
+            For support or partnership opportunities, please reach out to us.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        ©
+        <script>
+          document.write(new Date().getFullYear());
+        </script>
+        ForgeIQ. All rights reserved.
+      </p>
+      <p>
+        <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> |
+        <a href="#">Support</a>
+      </p>
+    </footer>
+  </body>
+</html>
